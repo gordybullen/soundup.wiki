@@ -70,16 +70,6 @@
 | `updated_at`        | datetime       | not null                       |
 <br />
 
-## `track_likes (join table, polymorphic for track and album likes??)`
-| **column name**   | **data type**  | **details**                                |
-|-------------------|----------------|--------------------------------------------|
-| `id`              | integer        | not null, primary key                      |
-| `user_id`         | integer        | not null, indexed, unique pair on track_id |
-| `track_id`        | integer        | not null, indexed, unique pair on user_id  |
-| `created_at`      | datetime       | not null                                   |
-| `updated_at`      | datetime       | not null                                   |
-<br />
-
 ## `comments`
 | **column name**     | **data type**  | **details**                    |
 |---------------------|----------------|--------------------------------|
@@ -89,6 +79,16 @@
 | `parent_comment_id` | integer        |                                |
 | `created_at`        | datetime       | not null                       |
 | `updated_at`        | datetime       | not null                       |
+<br />
+
+## `track_likes (join table, polymorphic for track and album likes??)`
+| **column name**   | **data type**  | **details**                                |
+|-------------------|----------------|--------------------------------------------|
+| `id`              | integer        | not null, primary key                      |
+| `user_id`         | integer        | not null, indexed, unique pair on track_id |
+| `track_id`        | integer        | not null, indexed, unique pair on user_id  |
+| `created_at`      | datetime       | not null                                   |
+| `updated_at`      | datetime       | not null                                   |
 <br />
 
 ## `user_playlist_tracks (join table)`
