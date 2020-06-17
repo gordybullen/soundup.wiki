@@ -50,7 +50,7 @@
 | `updated_at`        | datetime       | not null                       |
 <br />
 
-## `follows`
+## `follows (join table??)`
 | **column name**     | **data type**  | **details**                                   |
 |---------------------|----------------|-----------------------------------------------|
 | `id`                | integer        | not null, primary key                         |
