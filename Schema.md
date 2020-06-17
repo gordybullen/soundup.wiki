@@ -7,7 +7,7 @@
 | `password_digest` | string         | not null                  |
 | `session_token`   | string         | not null, indexed, unique |
 | `location`        | string         |                           |
-| `about`           | string         |                           |
+| `about`           | text           |                           |
 | `created_at`      | datetime       | not null                  |
 | `updated_at`      | datetime       | not null                  |
 <br />
