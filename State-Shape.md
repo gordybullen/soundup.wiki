@@ -9,7 +9,8 @@
         title: "Jamming",
         description: "life is worth much more than gold",
         commentIds: [1, 2, 3],
-        likerIds: [23, 37]
+        likerIds: [23, 37],
+        reposterIds: [23]
       }
     },
     users: {
@@ -28,7 +29,7 @@
         email: "3lilbirds@gmail.com",
         likedTrackIds: [1, 2, 3],
         commentIds: [4, 5, 6],
-        follwingIds: [1, 2, 3],
+        followingIds: [1, 2, 3],
         followerIds: [1, 2, 3]
       }
     },
