@@ -43,7 +43,7 @@
         id: 1,
         user_id: 37,
         title: "Exodus",
-        description: "vibin"
+        description: "vibin",
         trackIds: [1],
       }
     },
