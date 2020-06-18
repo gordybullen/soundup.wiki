@@ -22,9 +22,6 @@
 | `genre`           | string         |                           |
 | `duration`        | integer        | not null                  |
 | `description`     | text           |                           |
-| `play_count`      | integer        | not null                  |
-| `like_count`      | integer        | not null                  |
-| `repost_count`    | integer        | not null                  |
 | `created_at`      | datetime       | not null                  |
 | `updated_at`      | datetime       | not null                  |
 <br />
