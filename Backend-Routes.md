@@ -20,7 +20,7 @@
 
 ### `playlists`
 * `GET /api/users/:user_id/playlists/:id` - returns a playlist
-* `GET /api/users/:user_id/playlists` - returns playlists created by user
+* `GET /api/users/:user_id/playlists` - returns playlists created by a user
 * `POST /api/playlists` - creates a playlist
 * `PATCH /api/playlists/:id` - edits a playlist
 * `DELETE /api/playlists/:id` - removes a playlist
