@@ -8,6 +8,7 @@
         albumId: 1,
         title: "Jamming",
         description: "life is worth much more than gold",
+        playCount: 400,
         commentIds: [1, 2, 3],
         likerIds: [23, 37],
         reposterIds: [23]
@@ -18,17 +19,21 @@
         id: 23,
         username: "jbock",
         email: "jbock@gmail.com",
+        trackIds: [],
         likedTrackIds: [1, 2, 3],
         commentIds: [1, 2, 3],
-        follwingIds: [1, 2, 3],
+        repostedTrackIds: [12, 37],
+        followingIds: [1, 2, 3],
         followerIds: [1, 2, 3]
       },
       37: {
         id: 37,
         username: "bmarley",
         email: "3lilbirds@gmail.com",
+        trackIds: [1],
         likedTrackIds: [1, 2, 3],
         commentIds: [4, 5, 6],
+        repostedTrackIds: [],
         followingIds: [1, 2, 3],
         followerIds: [1, 2, 3]
       }
@@ -39,6 +44,7 @@
         user_id: 37,
         title: "Exodus",
         description: "vibin"
+        trackIds: [1],
       }
     },
     playlists: {
