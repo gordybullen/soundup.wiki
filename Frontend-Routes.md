@@ -33,3 +33,6 @@ The following routes, defined in App, will render components between `NavBar` an
   * PlaylistShow
     * TrackIndex
       * TrackIndexItem
+* /:username/following
+  * FollowedIndex
+    * FollowedIndexItem
