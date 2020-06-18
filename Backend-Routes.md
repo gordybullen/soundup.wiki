@@ -18,6 +18,13 @@
 * `PATCH /api/tracks/:id` - edits a track
 * `DELETE /api/tracks/:id` - removes a track
 
+### `albums`
+* `GET /api/albums/:id` - returns an album
+* `GET /api/users/:user_id/albums` - returns albums created by a user
+* `POST /api/albums` - creates an album
+* `PATCH /api/albums/:id` - edits an album
+* `DELETE /api/albums/:id` - removes an album
+
 ### `playlists`
 * `GET /api/users/:user_id/playlists/:id` - returns a playlist
 * `GET /api/users/:user_id/playlists` - returns playlists created by a user
