@@ -13,13 +13,13 @@
 ### `tracks`
 * `GET /api/tracks` - returns relevant tracks (filtered by data/params)
 * `GET /api/tracks/:id` - returns a track
-* `GET /api/users/:user_id/tracks` - returns tracks created by user
+* `GET /api/users/:user_id/tracks` - returns tracks created by a user
 * `POST /api/tracks` - creates a track
 * `PATCH /api/tracks/:id` - edits a track
 * `DELETE /api/tracks/:id` - removes a track
 
 ### `playlists`
-* `GET /api/users/:user_id/playlists/:id` - returns playlist
+* `GET /api/users/:user_id/playlists/:id` - returns a playlist
 * `GET /api/users/:user_id/playlists` - returns playlists created by user
 * `POST /api/playlists` - creates a playlist
 * `PATCH /api/playlists/:id` - edits a playlist
