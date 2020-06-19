@@ -1,4 +1,4 @@
-SoundUp, a SoundCloud clone, is a music sharing and discovery platform where anyone can upload their music for others to experience and enjoy. What are you waiting for? Get down to the latest beats from your favorite artists on SoundUp!
+SoundUp, a SoundCloud clone, is a music sharing and discovery platform where anyone can upload their music for others to experience and enjoy. What are you waiting for? Get down on SoundUp to the latest beats from your favorite artists!
 
 ### **1. Hosting on Heroku (06/22/2020)**
 
