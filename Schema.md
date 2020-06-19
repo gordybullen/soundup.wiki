@@ -18,22 +18,10 @@
 | `id`              | integer        | not null, primary key     |
 | `title`           | string         | not null                  |
 | `user_id`         | integer        | not null                  |
-| `album_id`        | integer        |                           |
 | `genre`           | string         |                           |
 | `duration`        | integer        | not null                  |
 | `description`     | text           |                           |
 | `play_count`      | integer        | not null                  |
-| `created_at`      | datetime       | not null                  |
-| `updated_at`      | datetime       | not null                  |
-<br />
-
-## `albums`
-| **column name**   | **data type**  | **details**               |
-|-------------------|----------------|---------------------------|
-| `id`              | integer        | not null, primary key     |
-| `title`           | string         | not null                  |
-| `user_id`         | integer        | not null                  |
-| `description`     | text           |                           |
 | `created_at`      | datetime       | not null                  |
 | `updated_at`      | datetime       | not null                  |
 <br />
@@ -79,7 +67,7 @@
 | `updated_at`        | datetime       | not null                       |
 <br />
 
-## `track_likes (join table, polymorphic for track and album likes??)`
+## `likes (join table)`
 | **column name**   | **data type**  | **details**                                |
 |-------------------|----------------|--------------------------------------------|
 | `id`              | integer        | not null, primary key                      |
