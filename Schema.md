@@ -26,6 +26,17 @@
 | `updated_at`      | datetime       | not null                  |
 <br />
 
+## `comments`
+| **column name**     | **data type**  | **details**                    |
+|---------------------|----------------|--------------------------------|
+| `id`                | integer        | not null, primary key          |
+| `user_id`           | integer        | not null                       |
+| `body`              | text           | not null                       |
+| `parent_comment_id` | integer        |                                |
+| `created_at`        | datetime       | not null                       |
+| `updated_at`        | datetime       | not null                       |
+<br />
+
 ## `playlists`
 | **column name**     | **data type**  | **details**                    |
 |---------------------|----------------|--------------------------------|
@@ -34,6 +45,26 @@
 | `title`             | string         | not null                       |
 | `created_at`        | datetime       | not null                       |
 | `updated_at`        | datetime       | not null                       |
+<br />
+
+## `user_playlist_tracks (join table)`
+| **column name**     | **data type**  | **details**                    |
+|---------------------|----------------|--------------------------------|
+| `id`                | integer        | not null, primary key          |
+| `playlist_id`       | integer        | not null                       |
+| `track_id`          | integer        | not null                       |
+| `created_at`        | datetime       | not null                       |
+| `updated_at`        | datetime       | not null                       |
+<br />
+
+## `likes (join table)`
+| **column name**   | **data type**  | **details**                                |
+|-------------------|----------------|--------------------------------------------|
+| `id`              | integer        | not null, primary key                      |
+| `user_id`         | integer        | not null, indexed, unique pair on track_id |
+| `track_id`        | integer        | not null, indexed, unique pair on user_id  |
+| `created_at`      | datetime       | not null                                   |
+| `updated_at`      | datetime       | not null                                   |
 <br />
 
 ## `follows (join table??)`
@@ -55,35 +86,3 @@
 | `created_at`        | datetime       | not null                       |
 | `updated_at`        | datetime       | not null                       |
 <br />
-
-## `comments`
-| **column name**     | **data type**  | **details**                    |
-|---------------------|----------------|--------------------------------|
-| `id`                | integer        | not null, primary key          |
-| `user_id`           | integer        | not null                       |
-| `body`              | text           | not null                       |
-| `parent_comment_id` | integer        |                                |
-| `created_at`        | datetime       | not null                       |
-| `updated_at`        | datetime       | not null                       |
-<br />
-
-## `likes (join table)`
-| **column name**   | **data type**  | **details**                                |
-|-------------------|----------------|--------------------------------------------|
-| `id`              | integer        | not null, primary key                      |
-| `user_id`         | integer        | not null, indexed, unique pair on track_id |
-| `track_id`        | integer        | not null, indexed, unique pair on user_id  |
-| `created_at`      | datetime       | not null                                   |
-| `updated_at`      | datetime       | not null                                   |
-<br />
-
-## `user_playlist_tracks (join table)`
-| **column name**     | **data type**  | **details**                    |
-|---------------------|----------------|--------------------------------|
-| `id`                | integer        | not null, primary key          |
-| `playlist_id`       | integer        | not null                       |
-| `track_id`          | integer        | not null                       |
-| `created_at`        | datetime       | not null                       |
-| `updated_at`        | datetime       | not null                       |
-<br />
-
