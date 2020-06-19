@@ -5,7 +5,6 @@
       1: {
         id: 1,
         userId: 37,
-        albumId: 1,
         title: "Jamming",
         description: "life is worth much more than gold",
         playCount: 400,
@@ -38,21 +37,19 @@
         followerIds: [1, 2, 3]
       }
     },
-    albums: {
-      1: {
-        id: 1,
-        user_id: 37,
-        title: "Exodus",
-        description: "vibin",
-        trackIds: [1],
-      }
-    },
     playlists: {
       1: {
         id: 1,
         user_id: 23,
         title: "Jams",
         userPlaylistTracks: [1, 6, 25]
+      },
+      2: {
+        id: 2,
+        user_id: 37,
+        title: "Exodus",
+        description: "vibin",
+        userPlaylistTracks: [1],
       }
     },
     comments: {
