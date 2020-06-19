@@ -48,8 +48,7 @@
         id: 2,
         user_id: 37,
         title: "Exodus",
-        description: "vibin",
-        userPlaylistTracks: [1],
+        userPlaylistTracks: [1]
       }
     },
     comments: {
