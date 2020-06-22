@@ -8,9 +8,9 @@
         title: "Jamming",
         description: "life is worth much more than gold",
         playCount: 400,
-        commentIds: [1, 2, 3],
-        likerIds: [23, 37],
-        reposterIds: [23]
+        commentCount: 3,
+        likeCount: 10,
+        repostCount: 4
       },
       42: {
         id: 42,
@@ -18,9 +18,9 @@
         title: "On Top feat. T.Shirt",
         description: "I want the top",
         playCount: 123,
-        commentIds: [12, 24, 43],
-        likerIds: [23, 37, 49],
-        reposterIds: [23, 37]
+        commentCount: 5,
+        likeCount: 16,
+        repostCount: 2
       }
     },
     users: {
@@ -39,12 +39,8 @@
         id: 37,
         username: "bmarley",
         email: "3lilbirds@gmail.com",
-        trackIds: [1],
-        likedTrackIds: [1, 2, 3],
-        commentIds: [4, 5, 6],
-        repostedTrackIds: [],
-        followingIds: [1, 2, 3],
-        followerIds: [1, 2, 3]
+        followerCount: 2000,
+        trackCount: 12
       }
     },
     playlists: {
@@ -67,6 +63,18 @@
         userId: 23,
         trackId: 1,
         body: "this my fav of all time"
+      }
+    }
+    likes: {
+      1: {
+        id: 3,
+        userId: 23,
+        trackId: 1,
+      },
+      2: {
+        id: 6,
+        userId: 50,
+        trackId: 25,
       }
     }
   },
