@@ -21,7 +21,6 @@
 | `genre`           | string         |                           |
 | `duration`        | integer        | not null                  |
 | `description`     | text           |                           |
-| `play_count`      | integer        | not null                  |
 | `created_at`      | datetime       | not null                  |
 | `updated_at`      | datetime       | not null                  |
 <br />
@@ -30,6 +29,7 @@
 | **column name**     | **data type**  | **details**                    |
 |---------------------|----------------|--------------------------------|
 | `id`                | integer        | not null, primary key          |
+| `track_id`          | integer        | not null                       |
 | `user_id`           | integer        | not null                       |
 | `body`              | text           | not null                       |
 | `parent_comment_id` | integer        |                                |
@@ -47,7 +47,7 @@
 | `updated_at`        | datetime       | not null                       |
 <br />
 
-## `user_playlist_tracks (join table)`
+## `playlist_tracks (join table)`
 | **column name**     | **data type**  | **details**                    |
 |---------------------|----------------|--------------------------------|
 | `id`                | integer        | not null, primary key          |
@@ -67,7 +67,7 @@
 | `updated_at`      | datetime       | not null                                   |
 <br />
 
-## `follows (join table??)`
+## `follows (join table)`
 | **column name**     | **data type**  | **details**                                   |
 |---------------------|----------------|-----------------------------------------------|
 | `id`                | integer        | not null, primary key                         |
@@ -77,7 +77,7 @@
 | `updated_at`        | datetime       | not null                                      |
 <br />
 
-## `reposts`
+## `reposts (join table)`
 | **column name**     | **data type**  | **details**                    |
 |---------------------|----------------|--------------------------------|
 | `id`                | integer        | not null, primary key          |
