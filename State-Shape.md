@@ -28,12 +28,8 @@
         id: 23,
         username: "jbock",
         email: "jbock@gmail.com",
-        trackIds: [],
-        likedTrackIds: [1, 2, 3],
-        commentIds: [1, 2, 3],
-        repostedTrackIds: [12, 37],
-        followingIds: [1, 2, 3],
-        followerIds: [1, 2, 3]
+        followerCount: 42,
+        trackCount: 0
       },
       37: {
         id: 37,
@@ -48,13 +44,11 @@
         id: 1,
         user_id: 23,
         title: "Jams",
-        userPlaylistTracks: [1, 6, 25]
       },
       2: {
         id: 2,
         user_id: 37,
         title: "Exodus",
-        userPlaylistTracks: [1]
       }
     },
     comments: {
@@ -63,20 +57,62 @@
         userId: 23,
         trackId: 1,
         body: "this my fav of all time"
+      },
+      7: {
+        id: 7,
+        userId: 30,
+        trackId: 42,
+        body: "that drop tho"
       }
-    }
+    },
     likes: {
       1: {
-        id: 3,
+        id: 1,
         userId: 23,
         trackId: 1,
       },
       2: {
-        id: 6,
+        id: 2,
         userId: 50,
         trackId: 25,
       }
-    }
+    },
+    follows: {
+      1: {
+        id: 1,
+        followerId: 23,
+        followedId: 37
+      },
+      2: {
+        id: 2,
+        followerId: 1,
+        followedId: 7
+      }
+    },
+    reposts: {
+      1: {
+        id: 1,
+        userId: 23,
+        trackId: 3
+      },
+      2: {
+        id: 2,
+        userId: 4,
+        trackId: 12
+      }
+    },
+    playlist_tracks: {
+      1: {
+        id: 1,
+        playlistId: 23,
+        trackId: 3
+      },
+      2: {
+        id: 2,
+        playlistId: 23,
+        trackId: 31
+      }
+    },
   },
   ui: {
     loading: true/false
