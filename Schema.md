@@ -78,11 +78,11 @@
 <br />
 
 ## `reposts (join table)`
-| **column name**     | **data type**  | **details**                    |
-|---------------------|----------------|--------------------------------|
-| `id`                | integer        | not null, primary key          |
-| `user_id`           | integer        | not null                       |
-| `track_id`          | integer        | not null                       |
-| `created_at`        | datetime       | not null                       |
-| `updated_at`        | datetime       | not null                       |
+| **column name**     | **data type**  | **details**                                |
+|---------------------|----------------|--------------------------------------------|
+| `id`                | integer        | not null, primary key                      |
+| `user_id`           | integer        | not null, indexed, unique pair on track_id |
+| `track_id`          | integer        | not null, indexed, unique pair on user_id  |
+| `created_at`        | datetime       | not null                                   |
+| `updated_at`        | datetime       | not null                                   |
 <br />
