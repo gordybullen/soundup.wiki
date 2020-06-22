@@ -25,6 +25,10 @@
 * `PATCH /api/playlists/:id` - edits a playlist
 * `DELETE /api/playlists/:id` - removes a playlist
 
+### `playlist_tracks`
+* `POST /api/playlists/:playlist_id/tracks/:id` - adds a track to a playlist
+* `DELETE /api/playlists/:playlist_id/tracks/:id` - removes a track from a playlist
+
 ### `likes`
 * `POST /api/tracks/:track_id/likes` - likes a track
 * `DELETE /api/tracks/:track_id/likes` - unlikes a track
