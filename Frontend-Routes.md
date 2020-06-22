@@ -36,3 +36,6 @@ The following routes, defined in App, will render components between `NavBar` an
 * /:username/following
   * FollowedIndex
     * FollowedIndexItem
+* /:username/reposts
+  * TrackIndex
+    * TrackIndexItem
