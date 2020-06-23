@@ -121,6 +121,6 @@
     login: ["Incorrect username/password combination"],
     trackForm: ["Track title cannot be blank"]
   },
-  session: { currentUserId: 37 }
+  session: { id: 37 }
 }
 ```
