@@ -1,12 +1,12 @@
 ## Components
 * Root
   * App
-    * NavBar
-    * (main component goes here)
-    * MusicPlayer
+    * Header (NavBar)
+    * Layout (main component goes inside Layout)
+    * Footer (MusicPlayer)
 
 ## Routes
-The following routes, defined in App, will render components between `NavBar` and `MusicPlayer`:
+The following routes, defined in App, will render components between `Header` and `Footer`:
 * /
   * Splash
 * /login
