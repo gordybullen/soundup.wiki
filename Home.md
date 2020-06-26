@@ -1,7 +1,7 @@
 Welcome to the SoundUp wiki!
 
 Links:
-* [SoundUp Live]()
+* [SoundUp Live](https://soundup-us.herokuapp.com/#/)
 * [Backend Routes](https://github.com/gordybullen/soundup/wiki/Backend-Routes)
 * [Frontend Routes](https://github.com/gordybullen/soundup/wiki/Frontend-Routes)
 * [MVP List](https://github.com/gordybullen/soundup/wiki/MVP-List)
