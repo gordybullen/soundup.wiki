@@ -38,7 +38,7 @@
 | `id`                | integer        | not null, primary key          |
 | `track_id`          | integer        | not null, indexed, foreign key |
 | `user_id`           | integer        | not null, indexed, foreign key |
-| `parent_comment_id` | integer        | not null, indexed, foreign key |
+| `parent_comment_id` | integer        | indexed, foreign key |
 | `body`              | text           | not null                       |
 | `created_at`        | datetime       | not null                       |
 | `updated_at`        | datetime       | not null                       |
