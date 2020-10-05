@@ -22,7 +22,6 @@
 | `user_id`         | integer        | not null, indexed, foreign key |
 | `title`           | string         | not null, indexed              |
 | `genre`           | string         |                                |
-| `duration`        | integer        | not null                       |
 | `description`     | text           |                                |
 | `created_at`      | datetime       | not null                       |
 | `updated_at`      | datetime       | not null                       |
