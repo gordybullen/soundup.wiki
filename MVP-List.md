@@ -12,7 +12,7 @@ SoundUp, a SoundCloud clone, is a music sharing and discovery platform where any
 * Tracks can be updated and deleted by their users
 * Users can view a track's page, where they can comment
 
-### **4. Music Player (06/26/2020, 2 days)**
+### **4. Audio Player (06/26/2020, 2 days)**
 * Tracks can be listened to via the Music Player
 * Music Player continuously plays tracks while navigating the site
 * Music player has functionality for previous, play/pause, next, volume level, liking/unliking track if user is logged in
